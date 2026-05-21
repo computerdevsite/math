@@ -3,536 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mathematics 9 Complete Answer Key with Solutions</title>
+    <title>Mathematics Dashboard - Answer Keys</title>
     <style>
         :root {
             --primary: #2c3e50;
-            --secondary: #34495e;
-            --accent: #2980b9;
-            --bg: #f8f9fa;
+            --accent-1: #2980b9;
+            --accent-2: #27ae60;
+            --accent-3: #8e44ad;
+            --accent-4: #d35400;
+            --bg: #f5f6fa;
             --card-bg: #ffffff;
-            --text: #333333;
-            --border: #dcdde1;
+            --text: #2c3e50;
         }
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
             background-color: var(--bg);
             color: var(--text);
             margin: 0;
-            padding: 20px;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
         }
 
-        .container {
-            max-width: 950px;
-            margin: 0 auto;
-        }
-
-        header {
-            text-align: center;
-            padding: 25px 0;
-            margin-bottom: 30px;
-            background: var(--primary);
-            color: white;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 26px;
-            letter-spacing: 1px;
-        }
-
-        header p {
-            margin: 5px 0 0 0;
-            opacity: 0.9;
-            font-size: 1.1em;
-        }
-
-        .section-card {
+        .dashboard-container {
             background: var(--card-bg);
-            border-radius: 8px;
-            padding: 25px;
-            margin-bottom: 25px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-            border: 1px solid var(--border);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-sizing: border-box;
         }
 
-        h2 {
-            color: var(--primary);
-            border-bottom: 2px solid var(--accent);
-            padding-bottom: 8px;
-            margin-top: 0;
-        }
-
-        h3 {
-            color: var(--secondary);
-            margin-top: 20px;
+        h1 {
+            font-size: 24px;
             margin-bottom: 10px;
-            font-size: 1.15em;
-            background: #eccc6833;
-            padding: 6px 12px;
-            border-radius: 4px;
-            border-left: 4px solid #eccc68;
+            color: var(--primary);
         }
 
-        .grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 12px;
-            margin-top: 15px;
+        p {
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 1.05em;
         }
 
-        @media (min-width: 650px) {
-            .grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        .answer-item {
-            background: #f1f2f6;
-            padding: 15px;
-            border-radius: 6px;
-            border-left: 4px solid var(--accent);
+        .button-grid {
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
+            gap: 15px;
         }
 
-        .answer-text {
-            font-size: 1.05em;
-            margin-bottom: 8px;
-        }
-
-        .answer-text strong {
-            color: #c0392b;
-            font-size: 1.15em;
-        }
-
-        .sol-btn {
-            background: #7f8c8d;
-            color: #fff;
-            border: none;
-            padding: 5px 10px;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 0.85em;
-            font-weight: bold;
-            align-self: flex-start;
-            transition: background 0.2s;
-            margin-top: 5px;
-        }
-
-        .sol-btn:hover {
-            background: #57606f;
-        }
-
-        .solution-pane {
-            display: none;
-            margin-top: 10px;
-            padding: 10px;
-            background: #ffffff;
-            border: 1px dashed #bdc3c7;
-            border-radius: 4px;
-            font-size: 0.9em;
-            color: #444;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
-            font-size: 0.95em;
-            box-shadow: 0 2px 3px rgba(0,0,0,0.02);
-        }
-
-        th, td {
-            border: 1px solid var(--border);
-            padding: 12px 10px;
-            text-align: left;
-        }
-
-        th {
-            background-color: var(--primary);
+        .nav-button {
+            display: block;
+            text-decoration: none;
             color: white;
+            padding: 16px 20px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.08);
         }
 
-        tr:nth-child(even) {
-            background-color: #f9f9f9;
+        .nav-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            filter: brightness(1.1);
         }
 
-        .check {
-            color: #27ae60;
-            font-weight: bold;
-            font-size: 1.3em;
-            text-align: center;
+        .nav-button:active {
+            transform: translateY(0);
         }
 
-        .note {
-            font-size: 0.9em;
-            color: #7f8c8d;
-            font-style: italic;
-            margin-top: -5px;
-            margin-bottom: 15px;
-        }
+        /* Unique Color Coding for each button */
+        .btn-1 { background-color: var(--accent-1); }
+        .btn-2 { background-color: var(--accent-2); }
+        .btn-3 { background-color: var(--accent-3); }
+        .btn-4 { background-color: var(--accent-4); }
+
     </style>
 </head>
 <body>
 
-<div class="container">
+<div class="dashboard-container">
+    <h1>Mathematics 9 Resources</h1>
+    <p>Select a worksheet answer key to open:</p>
 
-    <header>
-        <h1>MATHEMATICS 9 - COMPLETE WORKSEET ANSWER KEY</h1>
-        <p>BY: RONALD BROZO</p>
-    </header>
-
-    <div class="section-card">
-        <h2>Page 1: Triangle Midsegment Theorem</h2>
-        <p class="note">Teorya: Ang midsegment ng isang tatsulok ay laging parallel sa ikatlong side (base) nito, at ang haba nito ay laging kalahati (1/2) ng base.</p>
-        
-        <h3>Identify Three Pairs of Parallel Segments</h3>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text"><strong>Diagram 1:</strong> <br>• AB ∥ ON<br>• BC ∥ MO<br>• AC ∥ MN</div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Dahil ang mga puntos na A, B, at C ay mga midpoints ng mga gilid ng malaking tatsulok, ang mga linya sa loob ay laging parallel sa katapat nitong labas na linya.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text"><strong>Diagram 2:</strong> <br>• AB ∥ LK<br>• BC ∥ JL<br>• AC ∥ JK</div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Katulad sa Diagram 1, ang midsegment ay parallel sa base na hindi nito tinatamaan o kasalubong.</div>
-            </div>
-        </div>
-
-        <h3>Name the segment that is parallel to the given segment</h3>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text">3. AB ∥ <strong>ZY</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang ZY ay ang midsegment na katapat ng base segment na AB.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">4. AC ∥ <strong>XY</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang XY ay ang midsegment na katapat ng base segment na AC.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">5. CB ∥ <strong>XZ</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang XZ ay ang midsegment na katapat ng base segment na CB.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">6. XY ∥ <strong>AC</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Baligtad naman: ang base segment na AC ay parallel sa midsegment nitong XY.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">7. XY ∥ <strong>AC</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Inulit na tanong sa worksheet; pareho ang sagot sa #6.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">8. ZY ∥ <strong>AB</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang base segment na AB ay parallel sa midsegment nitong ZY.</div>
-            </div>
-        </div>
-
-        <h3>Midpoints of ΔQRS (Given: QR = 30, RS = 30, SQ = 18)</h3>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text">9. Find MN = <strong>9</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">MN ay midsegment na katapat ng SQ.<br>Formula: MN = SQ / 2<br>MN = 18 / 2 = 9.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">10. Find MQ = <strong>15</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">M ay midpoint ng QR, kaya hinahati nito ang QR sa dalawang pantay na bahagi.<br>Formula: MQ = QR / 2<br>MQ = 30 / 2 = 15.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">11. Find MP = <strong>15</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">MP ay midsegment na katapat ng RS.<br>Formula: MP = RS / 2<br>MP = 30 / 2 = 15.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">12. Find PS = <strong>15</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">P ay midpoint ng RS, kaya hinahati nito ang buong linya sa dalawa.<br>Formula: PS = RS / 2<br>PS = 30 / 2 = 15.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">13. Find PN = <strong>15</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">PN ay midsegment na katapat ng QR.<br>Formula: PN = QR / 2<br>PN = 30 / 2 = 15.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">14. Find RN ≈ <strong>28.62</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Ang RN ay isang median (linya mula sa vertex patungong midpoint). Dahil Isosceles ang tatsulok (30, 30, 18), maaari nating gamitin ang Pythagorean theorem sa kalahati nito:<br>RN = √(30² - 9²)<br>RN = √(900 - 81) = √819 ≈ 28.62.</div>
-            </div>
-        </div>
-
-        <h3>Algebra: Find the value of x</h3>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text">15. Value of x = <strong>17</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = 34, Midsegment = x.<br>Equation: 2(x) = 34 → x = 34 / 2 = 17.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">16. Value of x = <strong>20.5</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = 41, Midsegment = x.<br>Equation: 2(x) = 41 → x = 41 / 2 = 20.5.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">17. Value of x = <strong>7</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Ang kalahati ng base ay 2x, at ang katapat na midsegment ay 7. Kaya ang 2x ay doble ng 7.<br>Equation: 2x = 2(7) → 2x = 14 → x = 7.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">18. Value of x = <strong>9</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = 54, Midsegment = 3x.<br>Equation: 2(3x) = 54 → 6x = 54 → x = 54 / 6 = 9.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">19. Value of x = <strong>4</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = 5x, Midsegment = 10.<br>Equation: 5x = 2(10) → 5x = 20 → x = 20 / 5 = 4.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">20. Value of x = <strong>25.5</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = 35, Midsegment = x - 8.<br>Equation: 2(x - 8) = 35 → 2x - 16 = 35 → 2x = 51 → x = 51 / 2 = 25.5.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">21. Value of x = <strong>3</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = x + 9, Midsegment = 2x.<br>Equation: 2(2x) = x + 9 → 4x = x + 9 → 3x = 9 → x = 3.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">22. Value of x = <strong>3.5</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = 10x - 21, Midsegment = 2x.<br>Equation: 2(2x) = 10x - 21 → 4x = 10x - 21 → 21 = 6x → x = 21 / 6 = 3.5.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">23. Value of x = <strong>10</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Base = 4x + 20, Midsegment = 3x.<br>Equation: 2(3x) = 4x + 20 → 6x = 4x + 20 → 2x = 20 → x = 10.</div>
-            </div>
-        </div>
+    <div class="button-grid">
+        <a href="math.html" target="_blank" class="nav-button btn-1">ACTIVITY 1 Q3 & GEOMETRY</a>
+        <a href="math1.html" target="_blank" class="nav-button btn-2">TRIGONOMETRY</a>
+        <a href="math2.html" target="_blank" class="nav-button btn-3">SIMILAR TRIANGLES</a>
+        <a href="math3.html" target="_blank" class="nav-button btn-4">USING THE SINE AND COSINE RULES WORKSHEET</a>
     </div>
-
-    <div class="section-card">
-        <h2>Page 2: Practice Exercise 5.4 - Properties of Quadrilaterals</h2>
-        <p class="note">Tandaan: Ang Rectangle, Rhombus, at Square ay lahat mga uri rin ng Parallelogram kaya taglay nila ang lahat ng basic properties nito.</p>
-        <table>
-            <thead>
-                <tr>
-                    <th>Properties</th>
-                    <th style="text-align:center;">Parallelogram</th>
-                    <th style="text-align:center;">Rectangle</th>
-                    <th style="text-align:center;">Rhombus</th>
-                    <th style="text-align:center;">Square</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>1. Opposite sides are parallel.</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>2. Opposite sides are congruent.</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>3. Opposite angles are congruent.</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>4. Consecutive angles are supplementary.</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>5. Diagonals bisect each other.</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>6. Either diagonal forms two congruent triangles.</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>7. A pair of opposite sides is congruent and parallel.</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>8. Diagonals are perpendicular.</td><td></td><td></td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>9. A diagonal bisects a pair of opposite angles.</td><td></td><td></td><td class="check">✓</td><td class="check">✓</td></tr>
-                <tr><td>10. Diagonals are congruent.</td><td></td><td class="check">✓</td><td></td><td class="check">✓</td></tr>
-                <tr><td>11. Diagonals are both perpendicular and congruent.</td><td></td><td></td><td></td><td class="check">✓</td></tr>
-            </tbody>
-        </table>
-    </div>
-
-    <div class="section-card">
-        <h2>Page 2 & 3: Part B - Quadrilateral Properties Application</h2>
-        
-        <h3>1. If QUAD is a rectangle</h3>
-        <p class="note">Katangian: Ang mga diagonal ay magkakapantay (QA = UD) at ang apat na kanto ay laging 90°.</p>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text">a. ED = <strong>21</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Dahil UE = 21 at nagba-bisect ang diagonals, ang kabilang kalahati (ED) ay 21 din.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">b. DA = <strong>13.5</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang katapat na gilid ng DA ay QU. Sa rectangle, magkapantay ang katapat na gilid (QU = DA).</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">c. QD = <strong>44</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang katapat na gilid ng QD ay UA. Magkapantay sila kaya UA = 44.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">d. m∠QUA = <strong>90°</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang sulok o kanto ng bawat rectangle ay laging right angle o eksaktong 90°.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">e. m∠UQA = <strong>52°</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Ang kabuuang anggulo ng kanto Q ay 90°. <br>m∠UQA = 90° - m∠DQA = 90° - 38° = 52°.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">f. m∠AED = <strong>130°</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Gamit ang alternate interior angles, m∠QDA = m∠QAU = 25°. Dahil ang ΔEDA ay isang isosceles triangle, m∠EAD ay 25° din. Ang kabuuan ng triangles ay 180°:<br>m∠AED = 180° - 25° - 25° = 130°.</div>
-            </div>
-        </div>
-
-        <h3>2. If QUAD is a rhombus</h3>
-        <p class="note">Katangian: Ang lahat ng apat na gilid ay pantay-pantay. Ang diagonals ay nagtatagpo sa gitna na may 90° angle (perpendicular).</p>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text">a. DA = <strong>15</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Sa rhombus, lahat ng apat na gilid ay pantay (QU = UD = DA = AQ). Dahil QD = 15 (typo sa papel, dapat QU=15), ang DA ay 15 din.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">b. EU = <strong>11.5</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Ang buong diagonal DU ay 23. Ang EU ay kalahati nito: 23 / 2 = 11.5.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">c. EA = <strong>16.5</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">May maliit na typo sa tanong na QA, ito ay dapat EA. Dahil QE = 16.5, ang kalahati nitong si EA ay 16.5 din dahil nagba-bisect ang gitna.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">d. m∠QEU = <strong>90°</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang diagonals ng isang rhombus ay perpendicular, kaya laging 90° ang anggulo sa gitnang tagpuan (E).</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">e. m∠QDU = <strong>62°</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Hinahati (bisect) ng diagonal ang anggulo sa kanto. <br>m∠QDU = m∠QDA / 2 = 124° / 2 = 62°.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">f. m∠UQD = <strong>132°</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Ang magkasunod na anggulo (consecutive angles) ay may kabuuang 180°.<br>m∠UQD = 180° - 48° = 132°.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">g. m∠DQU = <strong>107°</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Katulad sa letrang f, m∠DQU = 180° - m∠UDA = 180° - 73° = 107°.</div>
-            </div>
-        </div>
-
-        <h3>3. If QUAD is a square</h3>
-        <p class="note">Katangian: Taglay ng square ang katangian ng rectangle at rhombus—lahat ng gilid ay pantay at lahat ng kanto ay 90°.</p>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text">a. DU = <strong>17.5</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Sa square, magkapantay ang haba ng dalawang diagonals (QA = DU).</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">b. QU = <strong>37</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Lahat ng apat na gilid ay pantay kaya kung DA = 37, ang QU ay 37 din.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">c. m∠QUA = <strong>90°</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Ang bawat sulok o kanto ng square ay laging 90°.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">d. m∠QED = <strong>90°</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Perpendicular ang diagonals ng square sa isa't isa, kaya 90° sa gitna.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">e. m∠UDA = <strong>90°</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Kanto ito ng square kaya awtomatikong 90°.</div>
-            </div>
-        </div>
-    </div>
-
-    <div class="section-card">
-        <h2>Page 3: Practice Exercise 5.5 - Triangle Midsegment Application</h2>
-        <p class="note">Batay sa ibinigay na diagram: M at N ay midpoints, kaya MN ang midsegment at BC ang base (BC = 2 × MN).</p>
-        <div class="grid">
-            <div class="answer-item">
-                <div class="answer-text">1) BC = <strong>24</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Doble ng midsegment ang base: 12 × 2 = 24.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">2) AN = <strong>18</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">N ay midpoint ng AB, kaya kalahati ito ng buong linya: 36 / 2 = 18.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">3) AC = <strong>25</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">M ay midpoint ng AC, kaya ang buong linya ay doble ng kalahati: 12.5 × 2 = 25.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">4) MN = <strong>18.5</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Kalahati ng base ang midsegment: 37 / 2 = 18.5.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">5) NB = <strong>x</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Kung ang buong AB ay 2x, ang bawat kalahati (AN at NB) ay x dahil sa midpoint.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">6) MC = <strong>y</strong></div>
-                <button class="sol-btn">Show Explanation</button>
-                <div class="solution-pane">Dahil M ay midpoint ng AC, ang itaas na bahagi (AM) at ibabang bahagi (MC) ay laging magkapantay.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">7) BC = <strong>2x - 2</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Formula: BC = 2(MN) → BC = 2(x - 1) = 2x - 2.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">8) AM = <strong>1.5x + 3</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">AM ay kalahati ng AC. <br>AM = (3x + 6) / 2 = 1.5x + 3.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">9) BC = <strong>24</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Equation: 2(x - 2) = x + 10 → 2x - 4 = x + 10 → x = 14.<br>I-substitute ang x sa BC: 14 + 10 = 24.</div>
-            </div>
-            <div class="answer-item">
-                <div class="answer-text">10) MC = <strong>11</strong></div>
-                <button class="sol-btn">Show Solution</button>
-                <div class="solution-pane">Dahil M ay midpoint, AC = 2(AM).<br>Equation: x + 20 = 2(3x + 5) → x + 20 = 6x + 10 → 10 = 5x → x = 2.<br>Kalkulahin ang AM: 3(2) + 5 = 11. Dahil AM = MC, ang sagot ay 11.</div>
-            </div>
-        </div>
-    </div>
-
 </div>
-
-<script>
-    // JavaScript Code para gumana ang pag-click ng "Show Solution" buttons
-    document.querySelectorAll('.sol-btn').forEach(button => {
-        button.addEventListener('click', () => {
-            const pane = button.nextElementSibling;
-            const isVisible = pane.style.display === 'block';
-            
-            pane.style.display = isVisible ? 'none' : 'block';
-            button.textContent = isVisible ? 'Show Solution' : 'Hide Solution';
-        });
-    });
-</script>
 
 </body>
 </html>
